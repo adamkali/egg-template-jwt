@@ -1,0 +1,30 @@
+namespace: __EGG_NAMESPACE__
+name: __EGG_APP_NAME__
+semver: 0.0.1
+license: __EGG_LICENSE__ 
+copyright:
+    year: 2025
+    author: __EGG_AUTHOR__
+server:
+    jwt: __EGG_JWT_SECRET__ 
+    port: __EGG_PORT__
+    frontend:
+        dir: __EGG_FRONTEND_DIR__ 
+        api: __EGG_FRONTEND_API__ 
+database:
+    url: __EGG_DB_URL__ 
+    sqlc:
+        repository: __EGG_SQLC_REPO__ 
+        schema: __EGG_SQLC_SCHEMA__
+        sql_or_go: __EGG_SQLC_TYPE__
+    queries: __EGG_DB_QUERIES__
+    migration:
+        protocol: __EGG_MIGRATION_PROTO__ 
+        destination: __EGG_MIGRATION_DEST__
+cache:
+    url: __EGG_CACHE_URL__ 
+s3:
+    url: __EGG_S3_URL__ 
+    access: __EGG_S3_ACCESS__
+    secret: __EGG_S3_SECRET__ 
+    secure: true
